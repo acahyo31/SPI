@@ -3,13 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masukan &amp; Saran Peraturan Perusahaan</title>
+  <meta name="description" content="Formulir masukan dan saran peraturan perusahaan." />
+
+  <!-- Preview dasar saat link dibagikan ke WhatsApp / Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Masukan &amp; Saran Peraturan Perusahaan" />
+  <meta property="og:description" content="Ketuk untuk membuka aplikasi dan menyampaikan masukan." />
+
+  <!-- Fallback redirect jika JavaScript nonaktif -->
   <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbzin36N8ELLx4qSPrwWU6a8VH-u7hee7zyHSjvhIBKMIN1W2oGr52HMx9EeviBMxXLR/exec" />
-  <title>Mengalihkan...</title>
+
+  <!-- Redirect utama (replace mencegah loop saat tekan tombol Back di HP) -->
   <script>
-    window.location.replace("https://script.google.com/macros/s/AKfycbzin36N8ELLx4qSPrwWU6a8VH-u7hee7zyHSjvhIBKMIN1W2oGr52HMx9EeviBMxXLR/exec");
+    (function () {
+      var targetUrl = "https://script.google.com/macros/s/AKfycbzin36N8ELLx4qSPrwWU6a8VH-u7hee7zyHSjvhIBKMIN1W2oGr52HMx9EeviBMxXLR/exec";
+      window.location.replace(targetUrl);
+    })();
   </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      color: #1e293b;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      max-width: 360px;
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+    .spinner {
+      width: 34px;
+      height: 34px;
+      border: 3px solid #e2e8f0;
+      border-top-color: #0f766e;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    h1 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    p {
+      font-size: 0.9rem;
+      color: #64748b;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #0f766e;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:active {
+      opacity: 0.9;
+    }
+  </style>
 </head>
-<body style="font-family: sans-serif; text-align: center; padding: 40px;">
-  <p>Sedang membuka aplikasi... Jika halaman tidak terbuka otomatis, <a href="https://script.google.com/macros/s/AKfycbzin36N8ELLx4qSPrwWU6a8VH-u7hee7zyHSjvhIBKMIN1W2oGr52HMx9EeviBMxXLR/exec">klik di sini</a>.</p>
+<body>
+  <main class="card">
+    <div class="spinner" aria-hidden="true"></div>
+    <h1>Membuka aplikasi...</h1>
+    <p>Jika halaman belum berpindah dalam beberapa detik, ketuk tombol di bawah.</p>
+    <a class="btn" href="https://script.google.com/macros/s/AKfycbzin36N8ELLx4qSPrwWU6a8VH-u7hee7zyHSjvhIBKMIN1W2oGr52HMx9EeviBMxXLR/exec">Buka Aplikasi</a>
+  </main>
 </body>
 </html>
